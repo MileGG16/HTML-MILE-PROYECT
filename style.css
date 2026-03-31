@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FDFBF7; 
+    color: #4A3728;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- HEADER --- */
+.header {
+    background-color: #8C6A50;
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header_contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-img { height: 50px; }
+
+.nav-menu_lista {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-menu_item a {
+    color: #FDFBF7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* --- BANNER --- */
+.banner {
+    background: 
+        linear-gradient(rgba(105, 105, 105, 0.7), rgba(47, 47, 47, 0.9)), 
+        url('IMG/camar_1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.banner h1 { 
+    font-size: 50px; 
+    color: #FFFFFF;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* --- GRILLA DE ICONOS --- */
+.portafolio_grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 0;
+    background-color: #FFFFFF;
+}
+
+.proyecto_caja {
+    width: 100%;
+    max-width: 450px;
+    height: 450px;
+    background: #FFFFFF
+    border: 2px solid #E0D5C1;   
+    display: flex;
+    justify-content: center;     
+    align-items: center;         
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(140, 106, 80, 0.1);
+}
+
+.icono { 
+    width: 60%;
+    display: block;
+    margin: auto;               
+}
+
+
+.seccion-texto {
+    background-color: #F9F4EF;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.seccion-texto p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+.footer {
+    background: 
+        linear-gradient(rgba(105, 105, 105, 0.7), rgba(47, 47, 47, 0.9)), 
+        url('IMG/Footer_2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    color: #FDFBF7;
+}
+
+.footer_contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer_img { width: 90px; }
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 992px) {
+    .banner h1 { font-size: 40px; }
+    .proyecto_caja { max-width: 350px; height: 350px; }
+}
+
+@media (max-width: 600px) {
+    .header_contenido {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .banner h1 { font-size: 30px; }
+    .banner { height: 200px; }
+    .portafolio_grid { padding: 40px 10px; }
+    .proyecto_caja { height: 300px; }
+    .footer_contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+}
